@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AR Birthday Experience</title>
+    
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="camera-container">
+        <div id="loading">Loading Camera & Microphone...<br><small>(Please allow permissions)</small></div>
+        
+        <div id="greeting"></div>
+
+        <audio id="bday-audio" src="Assets/happy_birthday.mp3" loop></audio>
+        <audio id="horn-audio" src="Assets/party_horn.mp3"></audio>
+        <audio id="greet-audio" src="Assets/birthday_greet.mp3"></audio>
+
+        <video id="webcam" autoplay playsinline></video>
+        <img id="cake" src="Assets/Unlit_Cake.png" alt="Cake">
+        <img id="match" src="Assets/Match.png" alt="Match">
+    </div>
+
+    <script src="bday.js"></script>
+</body>
+</html>
